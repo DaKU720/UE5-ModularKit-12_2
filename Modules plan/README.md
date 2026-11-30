@@ -4,10 +4,10 @@ Plan kitu modułowego **Cyberpunk Sci-Fi Slum Habitation Block**: siatka, lista 
 
 Pliki:
 
-- [`Modules_plan.drawio`](Modules_plan.drawio): jeden duży board ze wszystkimi 24 modułami, w 4 kolumnach (jedna kolumna na osobę). Otwierasz w [app.diagrams.net](https://app.diagrams.net) przez *File > Open from > Device*.
-- [`Modules_plan.pdf`](Modules_plan.pdf): podgląd, który GitHub pokazuje od razu po kliknięciu (strona = moduł, w kolejności numerów).
+- [`Modules_plan.pdf`](Modules_plan.pdf): board, strona = moduł (w kolejności numerów).
+- `NN_Nazwa.png`: screenshot blockoutu z Blendera z refami, osobno dla każdego modułu.
 
-Przy każdym module: wymiary, materiały, osoba, opis, zdjęcia referencyjne z czerwonymi ramkami (numer ramki = pozycja w legendzie pod zdjęciem) i pusta ramka na screenshot blockoutu.
+Przy każdym module: wymiary, materiały, osoba, opis, zdjęcia referencyjne z czerwonymi ramkami (numer ramki = pozycja w legendzie pod zdjęciem).
 
 ## Siatka
 
@@ -69,7 +69,4 @@ Podsumowanie: Dawid 01 do 06 · Maja 08 do 12 + 17 · Maria 07, 13 do 16, 24 · 
 ## Co robi każda osoba
 
 1. Blockout swoich 6 modułów w Blenderze na siatce 0,5 m, obrys zgodny z tabelą.
-2. Screenshot każdego modułu.
-3. Pobierz najnowszy `Modules_plan.drawio` (pull), otwórz w app.diagrams.net, wklej screenshoty w ramki „Screenshot blockoutu” w swojej kolumnie, zapisz i od razu wypchnij.
-4. Plik jest jeden dla wszystkich i git nie połączy dwóch wersji `.drawio`, więc edytujemy **po kolei**: zanim zaczniesz, napisz na grupie, że masz plik; po pushu daj znać, że jest wolny.
-5. Na koniec (jedna osoba): *File > Export as > PDF* i nadpisz `Modules_plan.pdf`, żeby podgląd na GitHubie miał screenshoty.
+2. Screenshot każdego modułu z Blendera (blockout + refy), zapisz jako `NN_Nazwa.png` (np. `07_Floor_Slab.png`) w folderze `Modules plan` i wypchnij.
