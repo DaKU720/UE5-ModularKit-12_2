@@ -6,6 +6,7 @@ Pliki:
 
 - [`Modules_plan.drawio`](Modules_plan.drawio): jeden duży board ze wszystkimi 24 modułami, w 4 kolumnach (jedna kolumna na osobę). Otwierasz w [app.diagrams.net](https://app.diagrams.net) przez *File > Open from > Device*.
 - [`Modules_plan.pdf`](Modules_plan.pdf): podgląd, który GitHub pokazuje od razu po kliknięciu (strona = moduł, w kolejności numerów).
+- [`moduly/`](moduly): **osobny PDF dla każdego modułu** (np. `03_Wall_Window.pdf`), jak w poleceniu. Po zmianach w drawio odśwież: `uv run --no-project --with pillow python tools/export_module_pdfs.py` (robi też nowy `Modules_plan.pdf`).
 
 Przy każdym module: wymiary, materiały, osoba, opis, zdjęcia referencyjne z czerwonymi ramkami (numer ramki = pozycja w legendzie pod zdjęciem) i pusta ramka na screenshot blockoutu.
 
@@ -85,4 +86,4 @@ Odtworzenie przez skrypty w [`tools/`](../tools): `build_blockout_dawid.py` (bud
 2. Screenshot każdego modułu.
 3. Pobierz najnowszy `Modules_plan.drawio` (pull), otwórz w app.diagrams.net, wklej screenshoty w ramki „Screenshot blockoutu” w swojej kolumnie, zapisz i od razu wypchnij.
 4. Plik jest jeden dla wszystkich i git nie połączy dwóch wersji `.drawio`, więc edytujemy **po kolei**: zanim zaczniesz, napisz na grupie, że masz plik; po pushu daj znać, że jest wolny.
-5. Na koniec (jedna osoba): *File > Export as > PDF* i nadpisz `Modules_plan.pdf`, żeby podgląd na GitHubie miał screenshoty.
+5. Na koniec (jedna osoba): odpal `tools/export_module_pdfs.py` (osobne PDF-y w `moduly/` + zbiorczy `Modules_plan.pdf`).
