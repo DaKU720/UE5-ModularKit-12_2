@@ -61,6 +61,19 @@ Trudne moduły oznaczone `*`. Każda osoba ma 6 modułów, w tym 3 trudne.
 
 Podsumowanie: Dawid 01 do 06 · Maja 08 do 12 + 17 · Maria 07, 13 do 16, 24 · Zuza 18 do 23. Pełny przydział w [przydzial_modulow.txt](przydzial_modulow.txt).
 
+## Blockout
+
+| Moduły | Plik | Screenshoty | Status |
+|---|---|---|---|
+| 01 do 06 (Dawid) | [`blockout/Blockout_Dawid.blend`](../blockout/Blockout_Dawid.blend) | [`blockout/`](blockout) (3/4 + front ortho) | gotowe, wklejone w drawio |
+| 07 do 24 | – | – | do zrobienia |
+
+Osie w Blenderze: fasada w płaszczyźnie Y = 0, patrzy w -Y (widok Front, numpad 1), ściana idzie w +Y. Pivot w (0, 0, 0) = dolny lewy narożnik fasady. Rama-skrzynka okna, parapet, daszek, lampa i szyld sklepu mogą wystawać przed fasadę (Y < 0, max 0,3 m); Wall_Shopfront ma 0,5 m głębokości, bo witryna jest cofnięta w ścianie (lico fasady równo z resztą ścian).
+
+Test łączenia: kolekcja `Preview` w tym samym pliku, 2 kondygnacje x 7 m + narożniki i ściana boczna ([podgląd](blockout/00_Preview_assembly.png)).
+
+Odtworzenie przez skrypty w [`tools/`](../tools): `build_blockout_dawid.py` (budowa), `check_modules.py` (wymiary i pivot), `render_blockout.py` (screenshoty), `embed_drawio.py` (wklejenie w ramki drawio).
+
 ## Brakujące referencje
 
 - 15 Stairs_Metal: zewnętrzne schody metalowe (stopnie z kratki, poręcz). Dozbiera Maria.
