@@ -1,14 +1,22 @@
 Referencje: Cyberpunk Sci-Fi Slum Habitation Block
-Razem: 36 zdjęć (9 pełnych obrazów + 27 wycinków detali z tych obrazów)
+Razem: 48 zdjęć (21 pełnych obrazów + 27 wycinków detali)
+Aktualizacja 01.12.2026: +12 zdjęć (budynki z każdej strony, schody, fundament, filar)
 
 KATEGORIE (prefiks nazwy pliku) I LICZBA ZDJĘĆ
-exterior   3   całe budynki z zewnątrz
+exterior  10   całe budynki z zewnątrz, w tym:
+                 front      5   przód budynku
+                 side       1   bok budynku
+                 back       1   tył budynku (zaplecze, zaułek)
+                 corner     3   narożniki
 street     6   ujęcia uliczne / koncepty dzielnicy
-detail    20   detale architektury, w tym:
+detail    25   detale architektury, w tym:
                  window     3   okna
                  door       4   drzwi i wejścia
                  roof       5   dachy, zadaszenia, markizy, okapy
                  balcony    2   balkony i wysunięte bryły
+                 stairs     3   schody zewnętrzne metalowe
+                 foundation 1   fundament / cokół
+                 pillar     1   filary i słupy
                  cables     2   kable, słupy, transformatory
                  sign       3   szyldy i neony
                  utilities  1   skrzynki, klimatyzatory, instalacje na ścianie
@@ -18,13 +26,26 @@ prop       2   propsy
 PEŁNE OBRAZY
 exterior_kato-japanese-building.jpg
 exterior_dystopian-slums-concept.png
-exterior_neon-tower-corner.png
+exterior_neon-tower-corner.png              (narożnik)
+exterior_kowloon-walled-city_front.jpg      (przód)
+exterior_kowloon-walled-city_side.jpg       (bok)
+exterior_chungking-mansions_front.jpg       (przód)
+exterior_hong-kong-facade_front.jpg         (przód)
+exterior_hong-kong-back-alley_back.jpg      (tył)
+exterior_mongkok-tong-lau_corner.jpg        (narożnik)
+exterior_mongkok-street_corner.jpg          (narożnik)
 street_neon-shantytown-alley.png
 street_neon-shantytown-small.png
 street_slums-battlemap.png
 street_slums-dusk.png
 street_slums-rumyanazarkova.png
 street_wasteland-city.png
+detail_stairs_01.jpg
+detail_stairs_02.jpg
+detail_stairs_03.jpg
+detail_foundation_01.jpg
+detail_pillar_01.jpg
+Źródła i licencje dociągniętych zdjęć: zrodla_licencje.txt
 
 WYCINKI: ŹRÓDŁO
 detail_window_01            exterior_kato-japanese-building.jpg

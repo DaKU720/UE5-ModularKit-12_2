@@ -4,8 +4,11 @@ Plan kitu modułowego **Cyberpunk Sci-Fi Slum Habitation Block**: siatka, lista 
 
 Pliki:
 
-- [`Modules_plan.pdf`](Modules_plan.pdf): board, strona = moduł (w kolejności numerów).
+- [`moduly/`](moduly): eksport boardu, **osobny PDF dla każdego modułu** (`NN_Nazwa.pdf`).
+- [`Modules_plan.pdf`](Modules_plan.pdf): ten sam board w jednym pliku, strona = moduł.
+- [`Modules_plan.drawio`](Modules_plan.drawio): źródło boardu (draw.io / diagrams.net).
 - `NN_Nazwa.png`: screenshot blockoutu z Blendera z refami, osobno dla każdego modułu.
+- [`przydzial_modulow.txt`](przydzial_modulow.txt): kto robi które moduły.
 
 Przy każdym module: wymiary, materiały, osoba, opis, zdjęcia referencyjne z czerwonymi ramkami (numer ramki = pozycja w legendzie pod zdjęciem).
 
@@ -61,12 +64,14 @@ Trudne moduły oznaczone `*`. Każda osoba ma 6 modułów, w tym 3 trudne.
 
 Podsumowanie: Dawid 01 do 06 · Maja 08 do 12 + 17 · Maria 07, 13 do 16, 24 · Zuza 18 do 23. Pełny przydział w [przydzial_modulow.txt](przydzial_modulow.txt).
 
-## Brakujące referencje
+## Referencje dla każdego modułu
 
-- 15 Stairs_Metal: zewnętrzne schody metalowe (stopnie z kratki, poręcz). Dozbiera Maria.
-- 09 Foundation_Plinth: cokół / fundament budynku z bliska. Dozbiera Maja.
+Każdy z 24 modułów ma na boardzie co najmniej jedno zdjęcie referencyjne z zaznaczonymi elementami do wymodelowania. Dozbierane 01.12: schody metalowe (15 Stairs_Metal) i cokół (09 Foundation_Plinth), pliki `detail_stairs_*` i `detail_foundation_*` w [`References`](../References).
 
 ## Co robi każda osoba
 
 1. Blockout swoich 6 modułów w Blenderze na siatce 0,5 m, obrys zgodny z tabelą.
 2. Screenshot każdego modułu z Blendera (blockout + refy), zapisz jako `NN_Nazwa.png` (np. `07_Floor_Slab.png`) w folderze `Modules plan` i wypchnij.
+3. Zapisz swój plik jako `blockout/Blockout_<Imię>.blend` (obiekty nazwane `SM_<Moduł>`, pivot w dolnym lewym narożniku fasady) i wypchnij go razem ze screenami.
+4. Eksport każdego modułu do `FBX/SM_<Moduł>.fbx` według [`FBX/README.md`](../FBX/README.md).
+5. Daj znać Dawidowi: wklei screeny w board (`tools/update_board.py`) i wyeksportuje PDF-y od nowa (`tools/export_module_pdfs.py`).

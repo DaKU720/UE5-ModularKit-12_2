@@ -120,3 +120,7 @@ Desktop.ini
 
 # --- Lokalne notatki ---
 backlog.md
+
+# --- Blender ---
+*.blend1
+*.blend2
