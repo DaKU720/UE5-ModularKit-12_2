@@ -124,3 +124,6 @@ backlog.md
 # --- Blender ---
 *.blend1
 *.blend2
+
+# Lokalne skrypty pomocnicze (Blender/UE), nie idą na GitHuba
+tools/
