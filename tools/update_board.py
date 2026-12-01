@@ -22,9 +22,22 @@ PLAN = os.path.join(REPO, "Modules plan")
 REFS = os.path.join(REPO, "References")
 DRAWIO = os.path.join(PLAN, "Modules_plan.drawio")
 
-# screenshoty blockoutu: ramka na boardzie -> plik w Modules plan/ (dopisz tu screeny 07-24, gdy dojdą)
-SHOTS = {"c23": "01_Wall_Solid.png", "c39": "02_Wall_Half.png", "c58": "03_Wall_Window.png",
-         "c80": "04_Wall_Door.png", "c99": "05_Wall_Shopfront.png", "c114": "06_Corner_Pillar.png"}
+# screenshoty blockoutu: ramka na boardzie -> plik w Modules plan/ (brakujące pliki są pomijane)
+SHOTS = {
+    # Dawid
+    "c23": "01_Wall_Solid.png", "c39": "02_Wall_Half.png", "c58": "03_Wall_Window.png",
+    "c80": "04_Wall_Door.png", "c99": "05_Wall_Shopfront.png", "c114": "06_Corner_Pillar.png",
+    # Maja
+    "c130": "08_Floor_Ledge.png", "c142": "09_Foundation_Plinth.png", "c154": "10_Roof_Parapet.png",
+    "c174": "11_Roof_Corrugated.png", "c190": "12_Awning.png", "c208": "17_Rooftop_Equipment.png",
+    # Maria
+    "c223": "07_Floor_Slab.png", "c238": "13_Balcony.png", "c253": "14_Railing.png",
+    "c262": "15_Stairs_Metal.png", "c281": "16_Addon_Box.png", "c300": "24_Props_Barrels.png",
+    # Zuza
+    "c319": "18_Utility_Pole.png", "c334": "19_Neon_Vertical.png", "c350": "20_Neon_Horizontal.png",
+    "c369": "21_AC_Unit.png", "c385": "22_Cables_Pipes.png", "c397": "23_Vending_Machine.png",
+}
+MAX_W = 1320  # szerokość sekcji modułu minus marginesy
 
 # ramka screenshotu -> osoba (moduły 07-24)
 PLACEHOLDERS = {
@@ -158,20 +171,24 @@ def main():
     for cid, text in {**TEXTS, **VALUES}.items():
         s = set_attr(s, cid, "value", escape(text, quote=True))
 
-    # 1. screenshoty 01-06 (4:3, wysokość ramki bez zmian)
-    for cid, fn in SHOTS.items():
+    # 1. screenshoty (proporcje obrazu, wysokość ramki 420 bez zmian, szerokość max MAX_W)
+    shots = {cid: fn for cid, fn in SHOTS.items() if os.path.exists(os.path.join(PLAN, fn))}
+    for cid, fn in shots.items():
         g = get_geom(s, cid)
         im = Image.open(os.path.join(PLAN, fn))
-        w = g["height"] * im.width / im.height
+        h = 420.0
+        w = h * im.width / im.height
+        if w > MAX_W:
+            w, h = MAX_W, MAX_W * im.height / im.width
         style = (IMG_STYLE.format(data_uri(im, 1200)) +
                  "strokeColor=#888888;strokeWidth=2;imageBorder=#888888;")
         s = set_attr(s, cid, "value", "")
         s = set_attr(s, cid, "style", style)
-        s = set_geom(s, cid, width=f"{w:.1f}")
+        s = set_geom(s, cid, width=f"{w:.1f}", height=f"{h:.1f}")
 
-    # 4. ramki 07-24
+    # 4. ramki bez screenshotu
     for cid, who in PLACEHOLDERS.items():
-        if cid in REMOVE:
+        if cid in REMOVE or cid in shots:
             continue
         s = set_attr(s, cid, "value", escape(f"Screenshot blockoutu: wkleja {who} (blockout w trakcie)", quote=True))
 
@@ -190,7 +207,8 @@ def main():
     s = s.replace("</root>", "".join(new) + "</root>", 1)
 
     open(DRAWIO, "w", encoding="utf-8", newline="").write(s)
-    print("screeny:", len(SHOTS), "| nowe refy:", len(NEW_REFS), "| ramki 07-24:", len(PLACEHOLDERS))
+    print("screeny:", len(shots), "/", len(SHOTS), "| nowe refy:", len(NEW_REFS),
+          "| bez screena:", sorted(set(SHOTS) - set(shots)))
 
 
 if __name__ == "__main__":
