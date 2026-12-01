@@ -43,6 +43,6 @@ Pliki `.blend` i `.fbx` są w Git LFS: po klonie GitHub Desktop pobiera je sam (
 | Osoba | Moduły | `.blend` | FBX | Screeny na boardzie |
 |---|---|---|---|---|
 | Dawid | 01 do 06 | `blockout/Blockout_Dawid.blend` | 6 / 6 | 6 / 6 |
-| Maja | 08 do 12, 17 | w trakcie | w trakcie | w trakcie |
-| Maria | 07, 13 do 16, 24 | w trakcie | w trakcie | w trakcie |
-| Zuza | 18 do 23 | w trakcie | w trakcie | w trakcie |
+| Maja | 08 do 12, 17 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
+| Maria | 07, 13 do 16, 24 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
+| Zuza | 18 do 23 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
