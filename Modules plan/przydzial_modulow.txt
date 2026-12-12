@@ -1,14 +1,15 @@
+Jak edytować: zmieniasz tylko swoją sekcję (wiersze pod swoim imieniem).
+Potem zapisujesz plik i robisz commit.
+
 Przydział modułów: Cyberpunk Sci-Fi Slum Habitation Block
-Razem: 24 moduły, po 6 na osobę (w tym po 3 trudne, oznaczone *)
+Razem: 22 moduły (trudne oznaczone *)
 Siatka: krok 0,5 m, moduł ściany 2 x 3 m, kondygnacja 3 m
 
 DAWID
   01  Wall_Solid           2 x 0,2 x 3 m
-  02  Wall_Half            1 x 0,2 x 3 m
   03  Wall_Window*         2 x 0,2 x 3 m, okno 1 x 1,5 m
   04  Wall_Door*           2 x 0,2 x 3 m, drzwi 1 x 2,2 m
   05  Wall_Shopfront*      2 x 0,5 x 3 m
-  06  Corner_Pillar        0,5 x 0,5 x 3 m
 
 MAJA
   08  Floor_Ledge          2 x 0,5 x 0,2 m

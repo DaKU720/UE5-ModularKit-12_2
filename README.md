@@ -30,7 +30,6 @@ Modularny kit w Unreal Engine 5.
 | Referencje (zdjęcia + lista kategorii) | [`References/`](References), [`References/kategorie.txt`](References/kategorie.txt) |
 | Plan modułów: board draw.io (źródło) | [`Modules plan/Modules_plan.drawio`](Modules%20plan/Modules_plan.drawio) |
 | Eksport boardu: osobny PDF dla każdego modułu | [`Modules plan/moduly/`](Modules%20plan/moduly) |
-| Eksport boardu: wszystkie moduły w jednym PDF | [`Modules plan/Modules_plan.pdf`](Modules%20plan/Modules_plan.pdf) |
 | Przydział modułów | [`Modules plan/przydzial_modulow.txt`](Modules%20plan/przydzial_modulow.txt) |
 | Blockouty w Blenderze (`.blend`, jeden plik na osobę) | [`blockout/`](blockout) |
 | Modele do UE5 (`SM_<Moduł>.fbx`) | [`FBX/`](FBX) |
@@ -42,7 +41,7 @@ Pliki `.blend` i `.fbx` są w Git LFS: po klonie GitHub Desktop pobiera je sam (
 
 | Osoba | Moduły | `.blend` | FBX | Screeny na boardzie |
 |---|---|---|---|---|
-| Dawid | 01 do 06 | `blockout/Blockout_Dawid.blend` | 6 / 6 | 6 / 6 |
+| Dawid | 01, 03 do 05 | `blockout/Blockout_Dawid.blend` | 0 / 4 | 4 / 4 (stare, do podmiany) |
 | Maja | 08 do 12, 17 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
 | Maria | 07, 13 do 16, 24 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
 | Zuza | 18 do 23 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
