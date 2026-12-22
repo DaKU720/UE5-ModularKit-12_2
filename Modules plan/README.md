@@ -1,6 +1,6 @@
 # Modules plan
 
-Plan kitu modułowego **Cyberpunk Sci-Fi Slum Habitation Block**: siatka, lista 22 modułów i reference board dla każdego modułu.
+Plan kitu modułowego **Cyberpunk Sci-Fi Slum Habitation Block**: siatka, lista 24 modułów i reference board.
 
 Pliki:
 
@@ -58,10 +58,12 @@ Trudne moduły oznaczone `*`. Kto robi który moduł: [przydzial_modulow.txt](pr
 | 22 | Cables_Pipes | 2 x 0,2 x 3 | guma, metal |
 | 23 | Vending_Machine* | 1 x 0,5 x 2 | metal, plastik, emissive |
 | 24 | Props_Barrels | 0,5 x 0,5 x 1 | metal, plastik, rdza |
+| 25 | Wall_Window_Small | 2 x 0,2 x 3, okno 0,4 x 0,6 | beton, rama metalowa, szkło |
+| 26 | Wall_Window_Wide | 4 x 0,2 x 3, trzy okna 0,9 x 1,65 | beton, rama metalowa, szkło |
 
 ## Referencje dla każdego modułu
 
-Każdy z 22 modułów ma na boardzie co najmniej jedno zdjęcie referencyjne z zaznaczonymi elementami do wymodelowania. Dozbierane 01.12: schody metalowe (15 Stairs_Metal) i cokół (09 Foundation_Plinth), pliki `detail_stairs_*` i `detail_foundation_*` w [`References`](../References).
+Moduły 01 do 24 mają na boardzie co najmniej jedno zdjęcie referencyjne z zaznaczonymi elementami do wymodelowania. Dozbierane 01.12: schody metalowe (15 Stairs_Metal) i cokół (09 Foundation_Plinth), pliki `detail_stairs_*` i `detail_foundation_*` w [`References`](../References).
 
 ## Co robi każda osoba
 
@@ -69,4 +71,4 @@ Każdy z 22 modułów ma na boardzie co najmniej jedno zdjęcie referencyjne z z
 2. Screenshot każdego modułu z Blendera (blockout + refy), zapisz jako `NN_Nazwa.png` (np. `07_Floor_Slab.png`) w folderze `Modules plan` i wypchnij.
 3. Zapisz swój plik jako `blockout/Blockout_<Imię>.blend` (obiekty nazwane `SM_<Moduł>`, pivot w dolnym lewym narożniku fasady) i wypchnij go razem ze screenami.
 4. Eksport każdego modułu do `FBX/SM_<Moduł>.fbx` według [`FBX/README.md`](../FBX/README.md).
-5. Daj znać Dawidowi: wklei screeny w board (`tools/update_board.py`) i wyeksportuje PDF-y od nowa (`tools/export_module_pdfs.py`).
+5. Daj znać Dawidowi: wklei screeny w board i wyeksportuje PDF-y od nowa.

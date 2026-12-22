@@ -33,15 +33,5 @@ Modularny kit w Unreal Engine 5.
 | Przydział modułów | [`Modules plan/przydzial_modulow.txt`](Modules%20plan/przydzial_modulow.txt) |
 | Blockouty w Blenderze (`.blend`, jeden plik na osobę) | [`blockout/`](blockout) |
 | Modele do UE5 (`SM_<Moduł>.fbx`) | [`FBX/`](FBX) |
-| Skrypty Blendera / boardu (budowa blockoutu, render, eksport FBX i PDF) | [`tools/`](tools) |
 
 Pliki `.blend` i `.fbx` są w Git LFS: po klonie GitHub Desktop pobiera je sam (w konsoli: `git lfs pull`).
-
-## Status blockoutów
-
-| Osoba | Moduły | `.blend` | FBX | Screeny na boardzie |
-|---|---|---|---|---|
-| Dawid | 01, 03 do 05 | `blockout/Blockout_Dawid.blend` | 0 / 4 | 4 / 4 (stare, do podmiany) |
-| Maja | 08 do 12, 17 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
-| Maria | 07, 13 do 16, 24 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
-| Zuza | 18 do 23 | do dodania (zad. 3.0) | do dodania (zad. 3.0) | 6 / 6 |
